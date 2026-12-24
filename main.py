@@ -14,22 +14,22 @@ from concurrent.futures import ThreadPoolExecutor
 # ==========================================
 SRC_FILE = "src.txt"
 OUTPUT_FILE = "sub/sub"
-BRAND_NAME = "IU"
+BRAND_NAME = "S"
 
 # دیتاسنترهای انتخابی: اسم یا شماره ASN (مثل 24940 یا AS24940)، با خط تیره از هم جدا کن
 CUSTOM_DC_FILE = "sub/custom-dc"
-CUSTOM_DC = "vultr-brainstorm-sharktech"
+CUSTOM_DC = "-"
 # کشورهای انتخابی: کد دو حرفی، با خط تیره از هم جدا کن
 CUSTOM_CO_FILE = "sub/custom-co"
-CUSTOM_CO = "us-de-ir"
+CUSTOM_CO = "us-de"
 # ترکیب دو فیلتر: هم دیتاسنتر انتخابی و هم کشور انتخابی
 CUSTOM_SUB_FILE = "sub/custom-sub"
 # پروتکل‌های انتخابی، فقط از دیتاسنترهای CUSTOM_DC و کشورهای CUSTOM_CO
 CUSTOM_PRO_FILE = "sub/custom-pro"
-CUSTOM_PRO = "socks5-vless-anytls"
+CUSTOM_PRO = "socks5-http-https-anytls"
 # همه‌ی کانفیگ‌ها به‌جز این دیتاسنترها (اسم یا شماره ASN)
 EXCLUDE_DC_FILE = "sub/sub-ex"
-EXCLUDE_DC = "madela-greenhost"
+EXCLUDE_DC = "madela-greenhost-cloudflare"
 # اسم‌های دیگه‌ای که یک دیتاسنتر توی دیتابیس ASN داره
 DC_ALIASES = {
     "vultr": ["choopa", "constant company"],
