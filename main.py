@@ -30,7 +30,7 @@ CUSTOM_PRO_FILE = "sub/custom-pro"
 CUSTOM_PRO = "anytls-http-https-sock-socks5"
 # همه‌ی کانفیگ‌ها به‌جز این دیتاسنترها (اسم یا شماره ASN)
 EXCLUDE_DC_FILE = "sub/sub-ex"
-EXCLUDE_DC = "madela-greenhost"
+EXCLUDE_DC = "madela-greenhost-cloudflare"
 # اسم‌های دیگه‌ای که یک دیتاسنتر توی دیتابیس ASN داره
 DC_ALIASES = {
     "vultr": ["choopa", "constant company"],
