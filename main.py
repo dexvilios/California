@@ -18,10 +18,10 @@ BRAND_NAME = "C"
 
 # دیتاسنترهای انتخابی: اسم یا شماره ASN (مثل 24940 یا AS24940)، با خط تیره از هم جدا کن
 CUSTOM_DC_FILE = "sub/custom-dc"
-CUSTOM_DC = "20473-11508-46407-133795-136258-46844-private-49683-47583-5065"
+CUSTOM_DC = "20473-11508-46407-133795-136258-46844-private-49683-47583-5065-privatecustomer"
 # کشورهای انتخابی: کد دو حرفی، با خط تیره از هم جدا کن
 CUSTOM_CO_FILE = "sub/custom-co"
-CUSTOM_CO = "us-de-ir-fi-sw-es-it-nl-fr"
+CUSTOM_CO = "us-de-fi-sw-es-it-nl-fr"
 # ترکیب دو فیلتر: هم دیتاسنتر انتخابی و هم کشور انتخابی
 CUSTOM_SUB_FILE = "sub/custom-sub"
 # پروتکل‌های انتخابی، همراه با CUSTOM_DC و CUSTOM_CO
