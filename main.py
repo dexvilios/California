@@ -18,16 +18,16 @@ BRAND_NAME = "IU"
 
 # دیتاسنترهای انتخابی: اسم یا شماره ASN (مثل 24940 یا AS24940)، با خط تیره از هم جدا کن
 CUSTOM_DC_FILE = "sub/custom-dc"
-CUSTOM_DC = ""
+CUSTOM_DC = "20473-11508-46407-133795-136258-46844-private-49683-47583-5065"
 # کشورهای انتخابی: کد دو حرفی، با خط تیره از هم جدا کن
 CUSTOM_CO_FILE = "sub/custom-co"
-CUSTOM_CO = "us-de-ir"
+CUSTOM_CO = "us-de-ir-fi-sw-es-it-nl-fr"
 # ترکیب دو فیلتر: هم دیتاسنتر انتخابی و هم کشور انتخابی
 CUSTOM_SUB_FILE = "sub/custom-sub"
 # پروتکل‌های انتخابی، همراه با CUSTOM_DC و CUSTOM_CO
 # هر کدوم از این سه معیار که "" باشه، توی custom-pro نادیده گرفته می‌شه
 CUSTOM_PRO_FILE = "sub/custom-pro"
-CUSTOM_PRO = "anytls"
+CUSTOM_PRO = "anytls-http-https-sock-socks5"
 # همه‌ی کانفیگ‌ها به‌جز این دیتاسنترها (اسم یا شماره ASN)
 EXCLUDE_DC_FILE = "sub/sub-ex"
 EXCLUDE_DC = "madela-greenhost"
