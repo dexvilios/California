@@ -27,7 +27,7 @@ CUSTOM_SUB_FILE = "sub/custom-sub"
 # پروتکل‌های انتخابی، همراه با CUSTOM_DC و CUSTOM_CO
 # هر کدوم از این سه معیار که "" باشه، توی custom-pro نادیده گرفته می‌شه
 CUSTOM_PRO_FILE = "sub/custom-pro"
-CUSTOM_PRO = "socks5-vless-anytls"
+CUSTOM_PRO = "anytls"
 # همه‌ی کانفیگ‌ها به‌جز این دیتاسنترها (اسم یا شماره ASN)
 EXCLUDE_DC_FILE = "sub/sub-ex"
 EXCLUDE_DC = "madela-greenhost"
