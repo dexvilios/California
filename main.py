@@ -26,7 +26,7 @@ CUSTOM_CO = "us-de"
 CUSTOM_SUB_FILE = "sub/custom-sub"
 # پروتکل‌های انتخابی، فقط از دیتاسنترهای CUSTOM_DC و کشورهای CUSTOM_CO
 CUSTOM_PRO_FILE = "sub/custom-pro"
-CUSTOM_PRO = "socks5-http-https-anytls"
+CUSTOM_PRO = "socks5-socks-http-https-anytls"
 # همه‌ی کانفیگ‌ها به‌جز این دیتاسنترها (اسم یا شماره ASN)
 EXCLUDE_DC_FILE = "sub/sub-ex"
 EXCLUDE_DC = "madela-greenhost-cloudflare"
