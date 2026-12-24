@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 # ==========================================
 SRC_FILE = "src.txt"
 OUTPUT_FILE = "sub/sub"
-BRAND_NAME = "IU"
+BRAND_NAME = "C"
 
 # دیتاسنترهای انتخابی: اسم یا شماره ASN (مثل 24940 یا AS24940)، با خط تیره از هم جدا کن
 CUSTOM_DC_FILE = "sub/custom-dc"
